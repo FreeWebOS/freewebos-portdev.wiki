@@ -1,1 +1,1 @@
-- [Petr Penzin][ppenzin]
+- [Petr Penzin](https://github.com/ppenzin/)
