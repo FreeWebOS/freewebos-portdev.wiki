@@ -8,7 +8,8 @@ advantages, etc.
 
 ## Contribution policy
 
-Finish [Contribution Policy](Contributing.md) doc.
+Turn ["Contributing"](Contributing) doc into action contribution policy,
+separate project proposal into a separate page.
 
 ## Port the build
 
