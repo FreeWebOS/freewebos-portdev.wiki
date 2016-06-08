@@ -8,8 +8,7 @@ advantages, etc.
 
 ## Contribution policy
 
-Turn ["Contributing"](Contributing) doc into actual contribution policy,
-separate project proposals into a separate page.
+Turn ["Contributing"](Contributing) doc into actual contribution policy (work in progress).
 
 ## Port the build
 
