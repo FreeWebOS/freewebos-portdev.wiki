@@ -1,1 +1,0 @@
-- [Petr Penzin](https://github.com/ppenzin/)
