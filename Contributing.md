@@ -1,6 +1,3 @@
-Contributing
-============
-
 Below are some possible projects, in no particular order. Everyone is welcome and encouraged to send us a pull request or drop [us][contr] a line.
 
 ### Continuous Integration

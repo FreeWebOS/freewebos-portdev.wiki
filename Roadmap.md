@@ -1,6 +1,3 @@
-Project Roadmap
-===============
-
 After some time treating this as a technical-only project we need to reevaluate
 some of the basics.
 
